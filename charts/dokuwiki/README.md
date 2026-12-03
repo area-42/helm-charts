@@ -85,6 +85,6 @@ Persistence is enabled by default. Make sure the pv is writeable by uid/gid 33 (
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Christoph Scholz | <christoph.scholz@gmail.com> | <https://github.com/ChaosKid42> |

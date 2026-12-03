@@ -1,8 +1,8 @@
 # LimeSurvey
 
-![Version: 0.3.110](https://img.shields.io/badge/Version-0.3.110-informational?style=for-the-badge)
+![Version: 0.3.111](https://img.shields.io/badge/Version-0.3.111-informational?style=for-the-badge)
 ![Type: application](https://img.shields.io/badge/Type-application-informational?style=for-the-badge)
-![AppVersion: 7.13.0](https://img.shields.io/badge/AppVersion-7.13.0-informational?style=for-the-badge)
+![AppVersion: 7.13.1](https://img.shields.io/badge/AppVersion-7.13.1-informational?style=for-the-badge)
 
 ## Description
 
@@ -147,6 +147,6 @@ helm install limesurvey \
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Christoph Scholz | <christoph.scholz@gmail.com> | <https://github.com/ChaosKid42> |
