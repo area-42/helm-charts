@@ -1,8 +1,8 @@
 # LimeSurvey
 
-![Version: 0.3.113](https://img.shields.io/badge/Version-0.3.113-informational?style=for-the-badge)
+![Version: 0.3.114](https://img.shields.io/badge/Version-0.3.114-informational?style=for-the-badge)
 ![Type: application](https://img.shields.io/badge/Type-application-informational?style=for-the-badge)
-![AppVersion: 7.15.0](https://img.shields.io/badge/AppVersion-7.15.0-informational?style=for-the-badge)
+![AppVersion: 7.15.1](https://img.shields.io/badge/AppVersion-7.15.1-informational?style=for-the-badge)
 
 ## Description
 
