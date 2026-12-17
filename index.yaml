@@ -10,7 +10,7 @@ entries:
     created: "2025-08-29T15:24:59.216165763Z"
     description: The OpenSource Wiki Software. This chart uses the official Docker
       image for DokuWiki.
-    digest: 821215088ebaf04b59eca60a3b31d3a9c907bfef3f37677312b8bd1b6984a1cb
+    digest: 9d3f2d4f6e9605ae310517fbffe301eef99688a1f39fe73d88cd1e1d0eab5499
     icon: https://raw.githubusercontent.com/area-42/helm-charts/main/charts/dokuwiki/icon.png
     maintainers:
     - email: christoph.scholz@gmail.com
@@ -58,7 +58,7 @@ entries:
     created: "2025-07-26T07:34:54.319994613Z"
     description: The OpenSource Wiki Software. This chart uses the official Docker
       image for DokuWiki.
-    digest: d6d55e2f2397851d1a943f9f4ba8a43c9089a1c69423db3072172c14b35a454d
+    digest: 549d50c58505d1dc5d8fab24d431cfe5111fdeebb2ce2d28d35947deef6c519c
     icon: https://raw.githubusercontent.com/area-42/helm-charts/main/charts/dokuwiki/icon.png
     maintainers:
     - email: christoph.scholz@gmail.com
